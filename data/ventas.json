@@ -1,0 +1,37 @@
+[
+    {
+        "fecha": "2026-04-19",
+        "hora": "02:06",
+        "productos": {
+            "Tlayuda Oaxaquena": 1,
+            "Chilaquiles Rojos": 1
+        },
+        "total": 85
+    },
+    {
+        "fecha": "2026-04-19",
+        "hora": "02:56",
+        "productos": {
+            "Pozole Rojo": 1,
+            "Chiles Rellenos": 1
+        },
+        "total": 90
+    },
+    {
+        "fecha": "2026-04-20",
+        "hora": "01:34",
+        "productos": {
+            "Mole Poblano": 1
+        },
+        "total": 45
+    },
+    {
+        "fecha": "2026-04-27",
+        "hora": "09:30",
+        "productos": {
+            "Mole Poblano": 1,
+            "Pozole Rojo": 1
+        },
+        "total": 95
+    }
+]
