@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # POS_TAP 🛒
 
 Sistema de Punto de Venta (POS) desarrollado con **Python + Flet** como parte del taller de Tópicos Avanzados.
@@ -56,3 +57,6 @@ python main.py
 ---
 
 > **Tópicos Avanzados** – Proyecto Educativo 2026
+=======
+# POS_TAP_Notas
+>>>>>>> b81dbc80044820e647bd14cc1991070b17a0bce0
